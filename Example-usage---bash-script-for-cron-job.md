@@ -1,4 +1,4 @@
-This is an example of what an Ansible template for a bash script running the job runner looks like:
+This is an example of what an Ansible template for a bash script executing the job runner looks like:
 
 ```bash
 #! /usr/bin/env bash
