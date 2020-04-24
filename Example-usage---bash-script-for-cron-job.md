@@ -19,5 +19,3 @@ export ALMA_API_JOB_RUNNER_URL="/almaws/v1/conf/jobs/SOMEJOBID?op=run"
 # Clean up old files
 find /opt/alma-api-job-runner/log -mtime +30 -type f -name '*dontpublishsuppressed.txt' -delete
 ```
-
-The `root` user runs this script as a cron job weekly. 
